@@ -1,0 +1,14 @@
+{
+  "$schema": "https://docs.claude.com/claude-plugin/plugin.json",
+  "name": "operation",
+  "description": "Operación del sistema eléctrico ibérico: atribución de curtailment por causa, eventos de indisponibilidad de unidades físicas (I90DIA16), restricciones técnicas por zona, volúmenes de balance por mecanismo (BS / RR / BT / RTR).",
+  "version": "0.1.0",
+  "author": {
+    "name": "Datons",
+    "email": "hola@datons.com",
+    "url": "https://datons.com"
+  },
+  "homepage": "https://datons.com/apps/esios",
+  "license": "MIT",
+  "keywords": ["energy", "electricity", "operation", "curtailment", "restrictions", "balancing", "esios", "ree", "i90", "indisponibilidad"]
+}

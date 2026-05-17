@@ -1,0 +1,14 @@
+{
+  "$schema": "https://docs.claude.com/claude-plugin/plugin.json",
+  "name": "markets",
+  "description": "Mercado eléctrico mayorista ibérico (MIBEL): precio del Mercado Diario (precio MD), demanda peninsular, generación por tecnología, servicios de banda secundaria y SRAD.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Datons",
+    "email": "hola@datons.com",
+    "url": "https://datons.com"
+  },
+  "homepage": "https://datons.com/apps/esios",
+  "license": "MIT",
+  "keywords": ["energy", "electricity", "market", "mibel", "esios", "ree", "omie", "iberia", "prices", "demand", "generation"]
+}

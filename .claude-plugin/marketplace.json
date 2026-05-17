@@ -1,0 +1,26 @@
+{
+  "$schema": "https://docs.claude.com/claude-plugin/marketplace.json",
+  "name": "energy-spain",
+  "owner": {
+    "name": "Datons",
+    "email": "hola@datons.com",
+    "url": "https://datons.com"
+  },
+  "description": "Agent plugins for Iberian energy (Spain) data — wholesale electricity market (MIBEL, OMIE), system operation (curtailment, balancing, restrictions), grid topology, settlement. Each plugin wraps a datons MCP service hosted at mcp.datons.com.",
+  "plugins": [
+    {
+      "name": "markets",
+      "source": "./markets",
+      "description": "Wholesale electricity market: daily prices (MIBEL precio MD), demand, generation by technology, balancing services (SRAD, banda secundaria).",
+      "category": "energy",
+      "tags": ["energy", "electricity", "market", "mibel", "omie", "esios", "ree", "prices"]
+    },
+    {
+      "name": "operation",
+      "source": "./operation",
+      "description": "System operation: curtailment cause attribution, generator unavailability events, technical restrictions, balancing volumes by mechanism.",
+      "category": "energy",
+      "tags": ["energy", "electricity", "operation", "curtailment", "restrictions", "balancing", "esios", "ree"]
+    }
+  ]
+}
