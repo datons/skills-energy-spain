@@ -1,0 +1,14 @@
+{
+  "$schema": "https://docs.claude.com/claude-plugin/plugin.json",
+  "name": "grid",
+  "description": "Topología y geolocalización del sistema eléctrico peninsular: instalaciones generadoras (23.5K), nudos de transporte (937), conexiones, capacidad de evacuación por nudo, asignación espacial planta↔nudo, distribución por CCAA/empresa.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Datons",
+    "email": "hola@datons.com",
+    "url": "https://datons.com"
+  },
+  "homepage": "https://datons.com/apps/esios",
+  "license": "MIT",
+  "keywords": ["energy", "electricity", "grid", "topology", "geolocation", "installations", "nodes", "evacuation", "ree", "arcgis"]
+}

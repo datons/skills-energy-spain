@@ -1,0 +1,14 @@
+{
+  "$schema": "https://docs.claude.com/claude-plugin/plugin.json",
+  "name": "billing",
+  "description": "Liquicomun y componentes de facturación eléctrica: 14 versiones de settlement (A1-C7), componentes de coste hora a hora (OMIE+SSAA+BOE+COEF_K+PYC), aplicación de fórmulas de precio final por tarifa (2.0TD, 3.0TD, 6.1TD).",
+  "version": "0.1.0",
+  "author": {
+    "name": "Datons",
+    "email": "hola@datons.com",
+    "url": "https://datons.com"
+  },
+  "homepage": "https://datons.com/apps/esios",
+  "license": "MIT",
+  "keywords": ["energy", "electricity", "billing", "settlement", "liquicomun", "tariff", "atr", "pvpc", "ree", "boe"]
+}

@@ -4,14 +4,15 @@ Claude Code / agent plugins for Spanish & Iberian energy data. Each plugin bundl
 
 ## Plugins
 
-- **`markets`** — Wholesale electricity market: precio MD (MIBEL daily auction), demand, generation by technology, balancing services (banda secundaria, SRAD).
-- **`operation`** — System operation: curtailment cause attribution, generator unavailability events from I90, technical restrictions, balancing volumes by mechanism.
+- **`markets`** (10 skills) — Wholesale electricity market: precio MD, precio intradiario, PVPC, demand, generation by technology, balancing services (banda secundaria, SRAD), Portugal cross-border, periodo comparison, system overcost.
+- **`operation`** (7 skills) — System operation: curtailment cause attribution, generator unavailability events from I90, technical restrictions by zone, top curtailment by company, outage rates by technology, restriction trends, imbalance ranking.
+- **`grid`** (6 skills) — Topology + geolocation: nearest installation, nearest transmission node, UP composition, node evacuation capacity, installations by company, territorial coverage.
+- **`billing`** (3 skills) — Settlement & billing: liquicomun firehose, billing components stack, tariff formula application.
 
 Roadmap:
 
-- `grid` — installations + transmission nodes + evacuation capacity (Plan A geolocation work)
-- `billing` — liquicomun + billing components + formula presets (Plan currently in progress)
 - `gas` — Spanish gas market (when datons starts ingesting MIBGAS / Enagás)
+- `forecast` — REE demand/wind/solar forecasts
 
 ## Install
 
@@ -21,6 +22,8 @@ Roadmap:
 claude plugin marketplace add github:datons/skills-energy-spain
 claude plugin install markets@energy-spain
 claude plugin install operation@energy-spain
+claude plugin install grid@energy-spain
+claude plugin install billing@energy-spain
 ```
 
 Or, inside Claude Code:
@@ -29,6 +32,8 @@ Or, inside Claude Code:
 /plugin marketplace add github:datons/skills-energy-spain
 /plugin install markets@energy-spain
 /plugin install operation@energy-spain
+/plugin install grid@energy-spain
+/plugin install billing@energy-spain
 ```
 
 ## Authentication
@@ -43,12 +48,13 @@ skills-energy-spain/
 ├── README.md
 ├── CONTRIBUTING.md
 ├── LICENSE
-├── markets/
+├── markets/   (10 skills)
 │   ├── .claude-plugin/plugin.json
 │   ├── README.md
 │   └── skills/<skill-name>/SKILL.md
-└── operation/
-    └── (same structure)
+├── operation/ (7 skills, same structure)
+├── grid/      (6 skills, same structure)
+└── billing/   (3 skills, same structure)
 ```
 
 ## Trust
